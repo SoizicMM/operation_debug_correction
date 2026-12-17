@@ -1,0 +1,216 @@
+/* PIXEL PARTY : couleurs, typographies, bordures et effets */
+/* La mise en page et les espacements sont gérés avec Tailwind dans index.html. */
+
+:root {
+  --encre: #292449;
+  --violet: #6337bc;
+  --rose: #f65fa8;
+  --creme: #fffaf3;
+  --jaune: #ffce68;
+}
+
+body {
+  background: var(--creme);
+  color: var(--encre);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+}
+
+/* 1. En-tête */
+.entete-site {
+  background: white;
+  border-bottom: 4px solid var(--jaune);
+}
+
+.logo-site {
+  font-size: 23px;
+  font-weight: 900;
+  text-decoration: none;
+  letter-spacing: -1px;
+  white-space: nowrap;
+}
+
+.logo-site span {
+  color: var(--rose);
+}
+
+.navigation a {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.navigation a:hover {
+  color: var(--violet);
+  text-decoration: underline;
+}
+
+/* 2. Bannière */
+.surtitre {
+  color: var(--violet);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.banniere h1 {
+  font-size: 64px;
+  line-height: 1.08;
+  letter-spacing: -2px;
+}
+
+.banniere h1 span {
+  color: var(--rose);
+}
+
+.texte-banniere p {
+  font-size: 20px;
+  color: #4b4560;
+}
+
+.image-banniere {
+  border-radius: 30px;
+  box-shadow: 12px 12px 0 var(--jaune);
+}
+
+.bouton-principal,
+.bouton-billetterie {
+  background: var(--violet);
+  color: white;
+  border-radius: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.bouton-principal:hover {
+  background: #422180;
+  transform: translateY(-3px);
+}
+
+/* 3. Les stands */
+.section-jeux {
+  background: #f0ebff;
+}
+
+.titre-section h2 {
+  font-size: 42px;
+  font-weight: 800;
+}
+
+.titre-section p {
+  color: #5e5873;
+}
+
+.carte-jeu {
+  background: white;
+  border: 2px solid transparent;
+  border-radius: 21px;
+  box-shadow: 0 7px 23px #37245918;
+}
+
+.carte-jeu.jeu-vedette {
+  border-color: var(--rose);
+}
+
+.carte-jeu img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.etiquette {
+  font-size: 12px;
+  font-weight: 800;
+  color: #5531a2;
+  background: #ede3ff;
+  border-radius: 20px;
+}
+
+.carte-jeu h3 {
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.carte-jeu p {
+  color: #5d5870;
+}
+
+.lien-carte {
+  font-weight: 800;
+  color: #5431a2;
+  text-decoration: none;
+}
+
+.lien-carte:hover {
+  text-decoration: underline;
+}
+
+/* 4. Le programme */
+.liste-programme {
+  border: 2px solid #e1d8f6;
+  border-radius: 18px;
+  background: white;
+}
+
+.ligne-programme {
+  border-color: #e8e2f5;
+}
+
+.heure-programme {
+  color: #6537b5;
+  font-size: 20px;
+}
+
+.description-programme h3 {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.description-programme p {
+  color: #69637a;
+}
+
+.icone-programme {
+  font-size: 30px;
+}
+
+/* 5. Billetterie */
+.section-billetterie {
+  background: #ffe4a8;
+  border: 3px solid #eebf58;
+  border-radius: 26px;
+}
+
+.texte-billetterie h2 {
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.bouton-billetterie {
+  background: #272047;
+  white-space: nowrap;
+}
+
+.bouton-billetterie:hover {
+  background: #ec4a98;
+  transform: scale(1.05);
+}
+
+/* 6. Pied de page */
+.pied-page {
+  background: #292449;
+  color: white;
+}
+
+.contenu-pied-page p {
+  font-size: 13px;
+}
+
+.contenu-pied-page a {
+  color: #ffe9a8;
+  font-size: 13px;
+}

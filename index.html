@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixel Party | Festival des jeux</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Tailwind : disposition et espacements uniquement -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+  <!-- Les classes françaises sont définies dans style.css.
+       Les classes Tailwind gèrent la mise en page et les espacements. -->
+  <header class="entete-site">
+    <div class="conteneur contenu-entete mx-auto w-[calc(100%-3rem)] max-w-6xl flex min-h-20 flex-wrap items-center justify-between gap-5">
+      <a class="logo-site" href="#accueil">🎮 PIXEL<span>PARTY</span></a>
+      <nav class="navigation flex flex-wrap gap-6" aria-label="Navigation principale">
+        <a href="#jeux">Les jeux</a>
+        <a href="#programme">Programme</a>
+        <a href="#billetterie">Billetterie</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="accueil">
+    <section class="conteneur banniere grid grid-cols-1 items-center gap-9 py-16 md:grid-cols-2 mx-auto w-[calc(100%-3rem)] max-w-6xl" aria-labelledby="titre-festival">
+      <div class="texte-banniere min-w-0">
+        <span class="surtitre">LE FESTIVAL DES MONDES IMAGINAIRES</span>
+        <h1 id="titre-festival" class="my-5">PIXEL PARTY <span>2027</span></h1>
+        <p class="mb-7 max-w-md">Trois univers, des défis étonnants et une journée pour jouer sans limites.</p>
+        <a class="bouton-principal inline-block px-6 py-3" href="#jeux">Découvrir les jeux ↗</a>
+      </div>
+      <img class="image-banniere block aspect-[5/4] w-full object-cover" src="images/affiche-festival.svg" alt="Illustration d'une manette de jeu" />
+    </section>
+
+    <section id="jeux" class="section-jeux py-16">
+      <div class="conteneur mx-auto w-[calc(100%-3rem)] max-w-6xl">
+        <div class="titre-section mb-8 text-center">
+          <span class="surtitre">À NE PAS MANQUER</span>
+          <h2 class="my-2">Choisis ton univers</h2>
+          <p>Trois stands pour trois aventures complètement différentes !</p>
+        </div>
+        <div class="grille-jeux grid grid-cols-1 gap-6 md:grid-cols-3">
+          <article class="carte-jeu overflow-hidden">
+            <img src="images/jeu-espace.svg" alt="Une fusée spatiale" />
+            <div class="contenu-carte p-5">
+              <span class="etiquette inline-block px-3 py-1">Exploration</span>
+              <h3 class="mt-3 mb-1">Galaxie Turbo</h3>
+              <p class="mb-3">Pilote ta fusée et explore des planètes inconnues.</p>
+              <a class="lien-carte" href="#programme">Voir les horaires →</a>
+            </div>
+          </article>
+          <article class="carte-jeu jeu-vedette overflow-hidden">
+            <img src="images/jeu-robots.svg" alt="Un robot coloré" />
+            <div class="contenu-carte p-5">
+              <span class="etiquette inline-block px-3 py-1">Stratégie</span>
+              <h3 class="mt-3 mb-1">Robot Arena</h3>
+              <p class="mb-3">Construis ton robot pour relever des défis malins.</p>
+              <a class="lien-carte" href="#programme">Voir les horaires →</a>
+            </div>
+          </article>
+          <article class="carte-jeu overflow-hidden">
+            <img src="images/jeu-pixels.svg" alt="Une créature en pixel art" />
+            <div class="contenu-carte p-5">
+              <span class="etiquette inline-block px-3 py-1">Créativité</span>
+              <h3 class="mt-3 mb-1">Pixel Quest</h3>
+              <p class="mb-3">Invente un monde et pars à la recherche de trésors.</p>
+              <a class="lien-carte" href="#programme">Voir les horaires →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="programme" class="conteneur section-programme py-16 mx-auto w-[calc(100%-3rem)] max-w-6xl">
+      <div class="titre-section mb-8 text-center">
+        <span class="surtitre">LE PROGRAMME</span>
+        <h2 class="my-2">Une journée bien remplie</h2>
+        <p>Repère ton animation préférée.</p>
+      </div>
+      <div class="liste-programme overflow-hidden">
+        <div class="ligne-programme flex items-center gap-6 border-b px-6 py-5 last:border-b-0">
+          <strong class="heure-programme w-24 shrink-0">10 h 00</strong>
+          <div class="description-programme flex-1"><h3>Ouverture des portes</h3><p>Découverte libre de tous les stands.</p></div>
+          <span class="icone-programme">🚀</span>
+        </div>
+        <div class="ligne-programme flex items-center gap-6 border-b px-6 py-5 last:border-b-0">
+          <strong class="heure-programme w-24 shrink-0">13 h 30</strong>
+          <div class="description-programme flex-1"><h3>Défi des robots</h3><p>Affronte les inventions des autres joueurs.</p></div>
+          <span class="icone-programme">🤖</span>
+        </div>
+        <div class="ligne-programme flex items-center gap-6 border-b px-6 py-5 last:border-b-0">
+          <strong class="heure-programme w-24 shrink-0">16 h 00</strong>
+          <div class="description-programme flex-1"><h3>Finale Pixel Quest</h3><p>Présentation des mondes créés pendant la journée.</p></div>
+          <span class="icone-programme">🏆</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="billetterie" class="conteneur section-billetterie mb-16 flex flex-wrap items-center justify-between gap-6 px-9 py-8 mx-auto w-[calc(100%-3rem)] max-w-6xl">
+      <div class="texte-billetterie">
+        <span class="surtitre">PRÊT À NOUS REJOINDRE ?</span>
+        <h2 class="my-2">Le prochain joueur, c'est toi !</h2>
+        <p>Entrée gratuite, sourires obligatoires et imagination illimitée.</p>
+      </div>
+      <a class="bouton-billetterie inline-block shrink-0 px-6 py-3" href="mailto:festival@example.org?subject=Pixel%20Party">Réserver ma place ↗</a>
+    </section>
+  </main>
+
+  <footer class="pied-page py-7">
+    <div class="conteneur contenu-pied-page mx-auto w-[calc(100%-3rem)] max-w-6xl flex flex-wrap items-center justify-between gap-5">
+      <p>🎮 PIXEL PARTY · Un festival imaginaire conçu pour apprendre le HTML/CSS.</p>
+      <a href="#accueil">Retour en haut ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
